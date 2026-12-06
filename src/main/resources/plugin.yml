@@ -1,0 +1,9 @@
+name: CustomWeapons
+version: 1.0
+main: com.custom.weapons.CustomWeaponsPlugin
+api-version: '26.2'
+commands:
+  getweapon:
+    description: Give yourself a custom weapon for testing
+    usage: /getweapon <spear|sword|mace|all>
+    permission: customweapons.admin
